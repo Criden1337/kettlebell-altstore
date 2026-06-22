@@ -1,0 +1,34 @@
+{
+  "name": "Christian's Kettlebell",
+  "identifier": "io.wastehero.kettlebell.altstore",
+  "sourceURL": "https://raw.githubusercontent.com/Criden1337/kettlebell-altstore/main/source.json",
+  "apps": [
+    {
+      "name": "Kettlebell",
+      "bundleIdentifier": "com.anonymous.kettlebell-app",
+      "developerName": "Christian Pedersen",
+      "subtitle": "Kettlebell workouts",
+      "localizedDescription": "Kettlebell workout app built from r/kettlebell_workouts data.",
+      "iconURL": "https://raw.githubusercontent.com/Criden1337/kettlebell-altstore/main/icon.png",
+      "tintColor": "208AEF",
+      "category": "healthcare",
+      "screenshotURLs": [],
+      "version": "1.0.0",
+      "versionDate": "2026-06-22",
+      "versionDescription": "Initial sideload build.",
+      "downloadURL": "https://github.com/Criden1337/kettlebell-altstore/releases/download/v1.0.0/Kettlebell.ipa",
+      "size": 17361372,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-06-22",
+          "localizedDescription": "Initial sideload build.",
+          "downloadURL": "https://github.com/Criden1337/kettlebell-altstore/releases/download/v1.0.0/Kettlebell.ipa",
+          "size": 17361372,
+          "minOSVersion": "16.4"
+        }
+      ]
+    }
+  ]
+}
