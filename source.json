@@ -13,19 +13,19 @@
       "tintColor": "208AEF",
       "category": "healthcare",
       "screenshotURLs": [],
-      "version": "1.0.2",
+      "version": "1.0.3",
       "versionDate": "2026-06-22",
-      "versionDescription": "Automated build 1.0.2.",
-      "downloadURL": "https://github.com/Criden1337/kettlebell-altstore/releases/download/v1.0.2/Kettlebell.ipa",
-      "size": 19455274,
+      "versionDescription": "Automated build 1.0.3.",
+      "downloadURL": "https://github.com/Criden1337/kettlebell-altstore/releases/download/v1.0.3/Kettlebell.ipa",
+      "size": 19454512,
       "minOSVersion": "16.4",
       "versions": [
         {
-          "version": "1.0.2",
+          "version": "1.0.3",
           "date": "2026-06-22",
-          "localizedDescription": "Automated build 1.0.2.",
-          "downloadURL": "https://github.com/Criden1337/kettlebell-altstore/releases/download/v1.0.2/Kettlebell.ipa",
-          "size": 19455274,
+          "localizedDescription": "Automated build 1.0.3.",
+          "downloadURL": "https://github.com/Criden1337/kettlebell-altstore/releases/download/v1.0.3/Kettlebell.ipa",
+          "size": 19454512,
           "minOSVersion": "16.4"
         }
       ]
